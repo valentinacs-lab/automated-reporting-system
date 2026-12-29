@@ -1,0 +1,15 @@
+{
+ "resumen": "Semana 29-Dec-2025: ingresos $18,748 (-0.5% vs semana anterior). Producto líder: Plan Pro (38% de ingresos).",
+ "alertas": [
+  "21 montos atípicos corregidos (posible error de captura).",
+  "77 registros duplicados eliminados."
+ ],
+ "calidad_datos": {
+  "filas_crudas": 3924,
+  "duplicados_eliminados": 77,
+  "fechas_invalidas": 0,
+  "montos_nulos": 39,
+  "outliers_corregidos": 21,
+  "filas_limpias": 3847
+ }
+}
